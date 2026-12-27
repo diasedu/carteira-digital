@@ -141,7 +141,3 @@ Cada teste usa `RefreshDatabase` (banco SQLite em memória, configurado em `phpu
 **Credenciais:**
 - E-mail: `demo@gmail.com`
 - Senha: `Demo@Senha123!`
-
-## Deploy
-
-- Link: https://fintech-wallet-pleno-production-cbbe6760.up.railway.app
